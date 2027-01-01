@@ -10,6 +10,8 @@
 
 Formado em ADS pelo IFNMG (2026). Busco vaga de **Desenvolvedor Júnior** ou **Analista de Sistemas**, com disponibilidade imediata (40h), remota, presencial ou com mudança.
 
+Membro do **GDG BH** (Google Developer Group Belo Horizonte).
+
 ## Projetos
 
 - **Ascanovi ERP:** gestão para cooperativa de catadores (React, Spring Boot, MySQL)
